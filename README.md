@@ -90,5 +90,5 @@ newman run collection.json -e environment.json
 - Location: Jakarta, Indonesia
 - Education: S1 Informatics Engineering, Universitas Indraprasta PGRI (2022-2026)
 - Background: backend development with Python and Java, and a Java developer internship
-- LinkedIn: https://www.linkedin.com/in/USERNAME
+- LinkedIn: https://www.linkedin.com/in/dimasfaozan
 - Email: dfrefanata@gmail.com
