@@ -91,4 +91,4 @@ newman run collection.json -e environment.json
 - Education: S1 Informatics Engineering, Universitas Indraprasta PGRI (2022-2026)
 - Background: backend development with Python and Java, and a Java developer internship
 - LinkedIn: https://www.linkedin.com/in/USERNAME
-- Email: your-email@example.com
+- Email: dfrefanata@gmail.com
